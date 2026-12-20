@@ -1,0 +1,11 @@
+{
+  "name": "restorandangelsin-static",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "node src/build.mjs --explicit-index --out preview",
+    "build:pages": "node src/build.mjs --out docs --base /restorandangelsin.com/",
+    "build:domain": "node src/build.mjs --out docs --base /"
+  }
+}

@@ -1,0 +1,3353 @@
+[
+ {
+  "slug": "kebapci-ustam",
+  "name": "Kebapçı Ustam",
+  "chain": null,
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "kadikoy",
+  "districtName": "Kadıköy",
+  "categories": [
+   "kebap"
+  ],
+  "foods": [
+   "adana-kebap",
+   "iskender",
+   "tavuk-kanat",
+   "doner",
+   "kunefe"
+  ],
+  "menus": [
+   "kampanyali",
+   "ogle-menusu",
+   "aile-menusu"
+  ],
+  "icon": "kebap",
+  "color": "#c4452c",
+  "rating": 4.8,
+  "reviews": 1240,
+  "eta": [
+   30,
+   45
+  ],
+  "minOrder": 200,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2009,
+  "hours": "10:00 - 23:00",
+  "address": "Kadıköy Merkez Mah. Örnek Sok. No: 10, Kadıköy / İstanbul",
+  "phone": "0212 555 10 30",
+  "whatsapp": "905550001000",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Kadıköy'de 2009 yılından beri hizmet veren Kebapçı Ustam, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "kebapci-ustam-m1",
+      "name": "Adana Menü",
+      "desc": "Adana kebap + ayran + künefe",
+      "price": 590,
+      "oldPrice": 680,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "ogle-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "kebapci-ustam-m2",
+      "name": "Aile Menüsü (4 kişilik)",
+      "desc": "2 Adana, 2 Tavuk şiş, 4 ayran, salata",
+      "price": 1490,
+      "oldPrice": 1720,
+      "foods": [],
+      "menus": [
+       "aile-menusu",
+       "kampanyali"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "kebaplar",
+    "name": "Kebaplar",
+    "items": [
+     {
+      "id": "kebapci-ustam-p3",
+      "name": "Adana Kebap",
+      "desc": "Zırhta çekilmiş acılı kıyma, lavaş, közlenmiş biber ve domates",
+      "price": 420,
+      "oldPrice": null,
+      "foods": [
+       "adana-kebap"
+      ],
+      "menus": [],
+      "icon": "kebap"
+     },
+     {
+      "id": "kebapci-ustam-p4",
+      "name": "Urfa Kebap",
+      "desc": "Acısız zırh kıyma, sumaklı soğan ve közlenmiş sebze",
+      "price": 420,
+      "oldPrice": null,
+      "foods": [
+       "adana-kebap"
+      ],
+      "menus": [],
+      "icon": "kebap"
+     },
+     {
+      "id": "kebapci-ustam-p5",
+      "name": "İskender",
+      "desc": "Yaprak döner, tereyağı, domates sosu ve yoğurt",
+      "price": 480,
+      "oldPrice": null,
+      "foods": [
+       "iskender"
+      ],
+      "menus": [],
+      "icon": "kebap"
+     },
+     {
+      "id": "kebapci-ustam-p6",
+      "name": "Tavuk Şiş",
+      "desc": "Marine edilmiş tavuk göğsü, bulgur pilavı ile",
+      "price": 360,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "durumler",
+    "name": "Dürümler",
+    "items": [
+     {
+      "id": "kebapci-ustam-p7",
+      "name": "Adana Dürüm",
+      "desc": "Lavaşa sarılı Adana, soğan ve maydanoz",
+      "price": 300,
+      "oldPrice": null,
+      "foods": [
+       "adana-kebap"
+      ],
+      "menus": [],
+      "icon": "durum"
+     },
+     {
+      "id": "kebapci-ustam-p8",
+      "name": "Et Döner Dürüm",
+      "desc": "Yaprak et döner, domates, turşu",
+      "price": 280,
+      "oldPrice": null,
+      "foods": [
+       "doner"
+      ],
+      "menus": [],
+      "icon": "durum"
+     },
+     {
+      "id": "kebapci-ustam-p9",
+      "name": "Tavuk Döner Dürüm",
+      "desc": "Tavuk döner, patates, özel sos",
+      "price": 210,
+      "oldPrice": null,
+      "foods": [
+       "doner"
+      ],
+      "menus": [],
+      "icon": "durum"
+     }
+    ]
+   },
+   {
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "items": [
+     {
+      "id": "kebapci-ustam-p10",
+      "name": "Künefe",
+      "desc": "Hatay peyniri ile sıcak servis",
+      "price": 190,
+      "oldPrice": null,
+      "foods": [
+       "kunefe"
+      ],
+      "menus": [],
+      "icon": "tatli"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "kebapci-ustam-p11",
+      "name": "Ayran",
+      "desc": "Yayık ayranı, 300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "kebapci-ustam-p12",
+      "name": "Şalgam",
+      "desc": "Acılı, 330 ml",
+      "price": 45,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lahmacun-sarayi-altunizade",
+  "name": "Lahmacun Sarayı Altunizade",
+  "chain": "lahmacun-sarayi",
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "uskudar",
+  "districtName": "Üsküdar",
+  "categories": [
+   "pide-lahmacun"
+  ],
+  "foods": [
+   "lahmacun",
+   "kasarli-pide"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "ogrenci-menusu",
+   "aile-menusu"
+  ],
+  "icon": "lahmacun",
+  "color": "#d9822b",
+  "rating": 4.7,
+  "reviews": 860,
+  "eta": [
+   25,
+   40
+  ],
+  "minOrder": 150,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2001,
+  "hours": "11:00 - 00:00",
+  "address": "Üsküdar Merkez Mah. Örnek Sok. No: 13, Üsküdar / İstanbul",
+  "phone": "0216 555 11 31",
+  "whatsapp": "905550001001",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Üsküdar'de 2001 yılından beri hizmet veren Lahmacun Sarayı Altunizade, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-altunizade-m1",
+      "name": "3 Lahmacun + Ayran",
+      "desc": "Öğle saatlerine özel",
+      "price": 315,
+      "oldPrice": 350,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "ogrenci-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "lahmacun-sarayi-altunizade-m2",
+      "name": "Pide Ziyafeti",
+      "desc": "2 kaşarlı + 1 kıymalı pide + 3 ayran",
+      "price": 750,
+      "oldPrice": 825,
+      "foods": [],
+      "menus": [
+       "aile-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "lahmacun",
+    "name": "Lahmacun",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-altunizade-p3",
+      "name": "Lahmacun",
+      "desc": "İnce hamur, el kıyması iç, limon ve yeşillik ile",
+      "price": 105,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     },
+     {
+      "id": "lahmacun-sarayi-altunizade-p4",
+      "name": "Acılı Lahmacun",
+      "desc": "Antep usulü acılı iç",
+      "price": 115,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     }
+    ]
+   },
+   {
+    "slug": "pideler",
+    "name": "Pideler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-altunizade-p5",
+      "name": "Kaşarlı Pide",
+      "desc": "Bol kaşar, tereyağı",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "lahmacun-sarayi-altunizade-p6",
+      "name": "Kıymalı Pide",
+      "desc": "Kıyma, soğan, biber",
+      "price": 240,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "lahmacun-sarayi-altunizade-p7",
+      "name": "Kuşbaşılı Kaşarlı Pide",
+      "desc": "Dana kuşbaşı ve kaşar",
+      "price": 305,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-altunizade-p8",
+      "name": "Ayran",
+      "desc": "Yayık ayranı, 300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "lahmacun-sarayi-altunizade-p9",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 50,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "napoli-firini",
+  "name": "Napoli Fırını",
+  "chain": null,
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "besiktas",
+  "districtName": "Beşiktaş",
+  "categories": [
+   "pizza"
+  ],
+  "foods": [
+   "margarita-pizza",
+   "karisik-pizza",
+   "tavuk-kanat"
+  ],
+  "menus": [
+   "kampanyali",
+   "aile-menusu",
+   "ogrenci-menusu",
+   "vejetaryen"
+  ],
+  "icon": "pizza",
+  "color": "#2f7d3a",
+  "rating": 4.6,
+  "reviews": 540,
+  "eta": [
+   35,
+   50
+  ],
+  "minOrder": 250,
+  "deliveryFee": 25,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2016,
+  "hours": "09:00 - 22:00",
+  "address": "Beşiktaş Merkez Mah. Örnek Sok. No: 16, Beşiktaş / İstanbul",
+  "phone": "0212 555 12 32",
+  "whatsapp": "905550001002",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Beşiktaş'de 2016 yılından beri hizmet veren Napoli Fırını, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "napoli-firini-m1",
+      "name": "2 Orta Pizza + 1 L Kola",
+      "desc": "İstediğin iki pizza",
+      "price": 705,
+      "oldPrice": 790,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "aile-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "napoli-firini-m2",
+      "name": "Öğrenci Menü",
+      "desc": "Küçük margarita + kutu kola",
+      "price": 240,
+      "oldPrice": 285,
+      "foods": [],
+      "menus": [
+       "ogrenci-menusu",
+       "vejetaryen"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "pizzalar",
+    "name": "Pizzalar",
+    "items": [
+     {
+      "id": "napoli-firini-p3",
+      "name": "Margarita",
+      "desc": "Domates sosu, mozzarella, fesleğen",
+      "price": 320,
+      "oldPrice": null,
+      "foods": [
+       "margarita-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     },
+     {
+      "id": "napoli-firini-p4",
+      "name": "Karışık",
+      "desc": "Sucuk, salam, mantar, biber, zeytin",
+      "price": 395,
+      "oldPrice": null,
+      "foods": [
+       "karisik-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     },
+     {
+      "id": "napoli-firini-p5",
+      "name": "Dört Peynirli",
+      "desc": "Mozzarella, cheddar, parmesan, rokfor",
+      "price": 420,
+      "oldPrice": null,
+      "foods": [
+       "karisik-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     },
+     {
+      "id": "napoli-firini-p6",
+      "name": "Sebzeli",
+      "desc": "Mantar, biber, mısır, zeytin, domates",
+      "price": 350,
+      "oldPrice": null,
+      "foods": [
+       "margarita-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     }
+    ]
+   },
+   {
+    "slug": "yan-urunler",
+    "name": "Yan Ürünler",
+    "items": [
+     {
+      "id": "napoli-firini-p7",
+      "name": "Sarımsaklı Ekmek",
+      "desc": "Fırından, tereyağlı",
+      "price": 100,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "napoli-firini-p8",
+      "name": "Tavuk Kanat (6 adet)",
+      "desc": "Barbekü soslu",
+      "price": 200,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "napoli-firini-p9",
+      "name": "Kola",
+      "desc": "1 L",
+      "price": 75,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "napoli-firini-p10",
+      "name": "Limonata",
+      "desc": "Ev yapımı, 330 ml",
+      "price": 65,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burger-atolyesi-nisantasi",
+  "name": "Burger Atölyesi Nişantaşı",
+  "chain": "burger-atolyesi",
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "sisli",
+  "districtName": "Şişli",
+  "categories": [
+   "burger"
+  ],
+  "foods": [
+   "cheeseburger",
+   "tavuk-kanat"
+  ],
+  "menus": [
+   "kampanyali",
+   "ogle-menusu",
+   "cocuk-menusu"
+  ],
+  "icon": "burger",
+  "color": "#1f1f1f",
+  "rating": 4.5,
+  "reviews": 980,
+  "eta": [
+   25,
+   35
+  ],
+  "minOrder": 200,
+  "deliveryFee": 20,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2018,
+  "hours": "10:00 - 23:00",
+  "address": "Şişli Merkez Mah. Örnek Sok. No: 19, Şişli / İstanbul",
+  "phone": "0216 555 13 33",
+  "whatsapp": "905550001003",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Şişli'de 2018 yılından beri hizmet veren Burger Atölyesi Nişantaşı, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "burger-atolyesi-nisantasi-m1",
+      "name": "Burger Menü",
+      "desc": "Klasik burger + patates + içecek",
+      "price": 380,
+      "oldPrice": 440,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "ogle-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-nisantasi-m2",
+      "name": "Çocuk Menüsü",
+      "desc": "Mini burger + patates + meyve suyu + oyuncak",
+      "price": 230,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [
+       "cocuk-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "burgerler",
+    "name": "Burgerler",
+    "items": [
+     {
+      "id": "burger-atolyesi-nisantasi-p3",
+      "name": "Klasik Burger",
+      "desc": "150 g dana köfte, marul, domates, turşu",
+      "price": 305,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-nisantasi-p4",
+      "name": "Cheeseburger",
+      "desc": "150 g köfte, çift cheddar, karamelize soğan",
+      "price": 335,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-nisantasi-p5",
+      "name": "Tavuk Burger",
+      "desc": "Çıtır tavuk, coleslaw, ranch sos",
+      "price": 275,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     }
+    ]
+   },
+   {
+    "slug": "atistirmaliklar",
+    "name": "Atıştırmalıklar",
+    "items": [
+     {
+      "id": "burger-atolyesi-nisantasi-p6",
+      "name": "Patates Kızartması",
+      "desc": "Baharatlı, büyük boy",
+      "price": 95,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-nisantasi-p7",
+      "name": "Tavuk Kanat (8 adet)",
+      "desc": "Acı soslu",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "burger-atolyesi-nisantasi-p8",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 55,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "burger-atolyesi-nisantasi-p9",
+      "name": "Ayran",
+      "desc": "300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anne-eli-ev-yemekleri",
+  "name": "Anne Eli Ev Yemekleri",
+  "chain": null,
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "atasehir",
+  "districtName": "Ataşehir",
+  "categories": [
+   "ev-yemekleri"
+  ],
+  "foods": [
+   "kuru-fasulye",
+   "manti"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "kampanyali",
+   "ogrenci-menusu"
+  ],
+  "icon": "tencere",
+  "color": "#b02a49",
+  "rating": 4.9,
+  "reviews": 410,
+  "eta": [
+   30,
+   40
+  ],
+  "minOrder": 180,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2012,
+  "hours": "11:00 - 00:00",
+  "address": "Ataşehir Merkez Mah. Örnek Sok. No: 22, Ataşehir / İstanbul",
+  "phone": "0212 555 14 34",
+  "whatsapp": "905550001004",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Ataşehir'de 2012 yılından beri hizmet veren Anne Eli Ev Yemekleri, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "anne-eli-ev-yemekleri-m1",
+      "name": "Öğle Tabldot",
+      "desc": "Çorba + ana yemek + pilav + tatlı",
+      "price": 290,
+      "oldPrice": 340,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "kampanyali"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "anne-eli-ev-yemekleri-m2",
+      "name": "Öğrenci Tabağı",
+      "desc": "Kuru fasulye + pilav + ayran",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [
+       "ogrenci-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "gunun-yemekleri",
+    "name": "Günün Yemekleri",
+    "items": [
+     {
+      "id": "anne-eli-ev-yemekleri-p3",
+      "name": "Kuru Fasulye",
+      "desc": "Tereyağlı, pilav ile",
+      "price": 210,
+      "oldPrice": null,
+      "foods": [
+       "kuru-fasulye"
+      ],
+      "menus": [],
+      "icon": "tencere"
+     },
+     {
+      "id": "anne-eli-ev-yemekleri-p4",
+      "name": "İzmir Köfte",
+      "desc": "Fırında patates ve biber ile",
+      "price": 260,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tencere"
+     },
+     {
+      "id": "anne-eli-ev-yemekleri-p5",
+      "name": "Karnıyarık",
+      "desc": "Kıymalı patlıcan, pilav ile",
+      "price": 250,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tencere"
+     }
+    ]
+   },
+   {
+    "slug": "manti-hamur-isi",
+    "name": "Mantı & Hamur İşi",
+    "items": [
+     {
+      "id": "anne-eli-ev-yemekleri-p6",
+      "name": "Kayseri Mantısı",
+      "desc": "Yoğurt, tereyağlı biber sos",
+      "price": 240,
+      "oldPrice": null,
+      "foods": [
+       "manti"
+      ],
+      "menus": [],
+      "icon": "manti"
+     },
+     {
+      "id": "anne-eli-ev-yemekleri-p7",
+      "name": "Su Böreği",
+      "desc": "Peynirli, 1 porsiyon",
+      "price": 150,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "corbalar",
+    "name": "Çorbalar",
+    "items": [
+     {
+      "id": "anne-eli-ev-yemekleri-p8",
+      "name": "Mercimek Çorbası",
+      "desc": "Limon ve kıtır ekmek ile",
+      "price": 90,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tencere"
+     }
+    ]
+   },
+   {
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "items": [
+     {
+      "id": "anne-eli-ev-yemekleri-p9",
+      "name": "Sütlaç",
+      "desc": "Fırın sütlaç",
+      "price": 110,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tatli"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cigkofteci-ali-usta",
+  "name": "Çiğköfteci Ali Usta",
+  "chain": null,
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "kadikoy",
+  "districtName": "Kadıköy",
+  "categories": [
+   "cig-kofte-durum",
+   "saglikli"
+  ],
+  "foods": [
+   "cig-kofte"
+  ],
+  "menus": [
+   "ogrenci-menusu",
+   "vejetaryen",
+   "aile-menusu"
+  ],
+  "icon": "durum",
+  "color": "#8a3d1f",
+  "rating": 4.4,
+  "reviews": 690,
+  "eta": [
+   20,
+   30
+  ],
+  "minOrder": 120,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2014,
+  "hours": "09:00 - 22:00",
+  "address": "Kadıköy Merkez Mah. Örnek Sok. No: 25, Kadıköy / İstanbul",
+  "phone": "0216 555 15 35",
+  "whatsapp": "905550001005",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Kadıköy'de 2014 yılından beri hizmet veren Çiğköfteci Ali Usta, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "cigkofteci-ali-usta-m1",
+      "name": "Dürüm Menü",
+      "desc": "2 dürüm + ayran",
+      "price": 230,
+      "oldPrice": 255,
+      "foods": [],
+      "menus": [
+       "ogrenci-menusu",
+       "vejetaryen"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "cigkofteci-ali-usta-m2",
+      "name": "Aile Boyu Paket",
+      "desc": "1 kg çiğ köfte + 4 içecek + yeşillik",
+      "price": 540,
+      "oldPrice": 600,
+      "foods": [],
+      "menus": [
+       "aile-menusu",
+       "vejetaryen"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "cig-kofte",
+    "name": "Çiğ Köfte",
+    "items": [
+     {
+      "id": "cigkofteci-ali-usta-p3",
+      "name": "Çiğ Köfte Dürüm",
+      "desc": "Lavaş, marul, nar ekşisi",
+      "price": 110,
+      "oldPrice": null,
+      "foods": [
+       "cig-kofte"
+      ],
+      "menus": [],
+      "icon": "durum"
+     },
+     {
+      "id": "cigkofteci-ali-usta-p4",
+      "name": "Çiğ Köfte Porsiyon (500 g)",
+      "desc": "Yeşillik ve 6 lavaş ile",
+      "price": 230,
+      "oldPrice": null,
+      "foods": [
+       "cig-kofte"
+      ],
+      "menus": [],
+      "icon": "durum"
+     },
+     {
+      "id": "cigkofteci-ali-usta-p5",
+      "name": "Çiğ Köfte Porsiyon (1 kg)",
+      "desc": "Yeşillik ve 12 lavaş ile",
+      "price": 420,
+      "oldPrice": null,
+      "foods": [
+       "cig-kofte"
+      ],
+      "menus": [],
+      "icon": "durum"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "cigkofteci-ali-usta-p6",
+      "name": "Ayran",
+      "desc": "300 ml",
+      "price": 35,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "cigkofteci-ali-usta-p7",
+      "name": "Şalgam",
+      "desc": "330 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "moda-kahvalti-evi",
+  "name": "Moda Kahvaltı Evi",
+  "chain": null,
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "kadikoy",
+  "districtName": "Kadıköy",
+  "categories": [
+   "kahvalti",
+   "kahve"
+  ],
+  "foods": [
+   "serpme-kahvalti"
+  ],
+  "menus": [
+   "aile-menusu",
+   "kampanyali"
+  ],
+  "icon": "kahvalti",
+  "color": "#e0a21c",
+  "rating": 4.7,
+  "reviews": 320,
+  "eta": [
+   35,
+   50
+  ],
+  "minOrder": 300,
+  "deliveryFee": 30,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2015,
+  "hours": "10:00 - 23:00",
+  "address": "Kadıköy Merkez Mah. Örnek Sok. No: 28, Kadıköy / İstanbul",
+  "phone": "0212 555 16 36",
+  "whatsapp": "905550001006",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Kadıköy'de 2015 yılından beri hizmet veren Moda Kahvaltı Evi, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "moda-kahvalti-evi-m1",
+      "name": "Hafta Sonu Kahvaltı Paketi",
+      "desc": "4 kişilik serpme + demlik çay",
+      "price": 1420,
+      "oldPrice": 1595,
+      "foods": [],
+      "menus": [
+       "aile-menusu",
+       "kampanyali"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "kahvalti",
+    "name": "Kahvaltı",
+    "items": [
+     {
+      "id": "moda-kahvalti-evi-p2",
+      "name": "Serpme Kahvaltı (2 kişilik)",
+      "desc": "Peynir çeşitleri, zeytin, reçel, bal-kaymak, sucuklu yumurta",
+      "price": 760,
+      "oldPrice": null,
+      "foods": [
+       "serpme-kahvalti"
+      ],
+      "menus": [],
+      "icon": "kahvalti"
+     },
+     {
+      "id": "moda-kahvalti-evi-p3",
+      "name": "Menemen",
+      "desc": "Domates, biber, yumurta",
+      "price": 200,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "kahvalti"
+     },
+     {
+      "id": "moda-kahvalti-evi-p4",
+      "name": "Sucuklu Yumurta",
+      "desc": "Sahanda",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "kahvalti"
+     }
+    ]
+   },
+   {
+    "slug": "sicaklar",
+    "name": "Sıcaklar",
+    "items": [
+     {
+      "id": "moda-kahvalti-evi-p5",
+      "name": "Sigara Böreği (6 adet)",
+      "desc": "Peynirli",
+      "price": 155,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "moda-kahvalti-evi-p6",
+      "name": "Demlik Çay",
+      "desc": "2 kişilik",
+      "price": 100,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "kahve"
+     },
+     {
+      "id": "moda-kahvalti-evi-p7",
+      "name": "Türk Kahvesi",
+      "desc": "Lokum ile",
+      "price": 90,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "kahve"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bogaz-balik",
+  "name": "Boğaz Balık",
+  "chain": null,
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "besiktas",
+  "districtName": "Beşiktaş",
+  "categories": [
+   "deniz-urunleri"
+  ],
+  "foods": [
+   "levrek"
+  ],
+  "menus": [
+   "kampanyali"
+  ],
+  "icon": "balik",
+  "color": "#2c6eac",
+  "rating": 4.6,
+  "reviews": 270,
+  "eta": [
+   40,
+   55
+  ],
+  "minOrder": 350,
+  "deliveryFee": 35,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2010,
+  "hours": "11:00 - 00:00",
+  "address": "Beşiktaş Merkez Mah. Örnek Sok. No: 31, Beşiktaş / İstanbul",
+  "phone": "0216 555 17 37",
+  "whatsapp": "905550001007",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Beşiktaş'de 2010 yılından beri hizmet veren Boğaz Balık, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "bogaz-balik-m1",
+      "name": "Balık Menü",
+      "desc": "Levrek + salata + tatlı",
+      "price": 735,
+      "oldPrice": 830,
+      "foods": [],
+      "menus": [
+       "kampanyali"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "baliklar",
+    "name": "Balıklar",
+    "items": [
+     {
+      "id": "bogaz-balik-p2",
+      "name": "Izgara Levrek",
+      "desc": "Roka salatası ve köz biber ile",
+      "price": 600,
+      "oldPrice": null,
+      "foods": [
+       "levrek"
+      ],
+      "menus": [],
+      "icon": "balik"
+     },
+     {
+      "id": "bogaz-balik-p3",
+      "name": "Balık Ekmek",
+      "desc": "Uskumru, soğan, marul",
+      "price": 255,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "balik"
+     },
+     {
+      "id": "bogaz-balik-p4",
+      "name": "Kalamar Tava",
+      "desc": "Tarator sos ile",
+      "price": 435,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "balik"
+     }
+    ]
+   },
+   {
+    "slug": "salatalar",
+    "name": "Salatalar",
+    "items": [
+     {
+      "id": "bogaz-balik-p5",
+      "name": "Çoban Salata",
+      "desc": "Domates, salatalık, biber, soğan",
+      "price": 140,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "salata"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "bogaz-balik-p6",
+      "name": "Limonata",
+      "desc": "330 ml",
+      "price": 70,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burger-atolyesi-tunali",
+  "name": "Burger Atölyesi Tunalı",
+  "chain": "burger-atolyesi",
+  "city": "ankara",
+  "cityName": "Ankara",
+  "district": "cankaya",
+  "districtName": "Çankaya",
+  "categories": [
+   "burger"
+  ],
+  "foods": [
+   "cheeseburger",
+   "tavuk-kanat"
+  ],
+  "menus": [
+   "kampanyali",
+   "ogle-menusu",
+   "cocuk-menusu"
+  ],
+  "icon": "burger",
+  "color": "#e8336d",
+  "rating": 4.5,
+  "reviews": 610,
+  "eta": [
+   25,
+   40
+  ],
+  "minOrder": 180,
+  "deliveryFee": 15,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2017,
+  "hours": "09:00 - 22:00",
+  "address": "Çankaya Merkez Mah. Örnek Sok. No: 34, Çankaya / Ankara",
+  "phone": "0212 555 18 38",
+  "whatsapp": "905550001008",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Çankaya'de 2017 yılından beri hizmet veren Burger Atölyesi Tunalı, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "burger-atolyesi-tunali-m1",
+      "name": "Burger Menü",
+      "desc": "Klasik burger + patates + içecek",
+      "price": 325,
+      "oldPrice": 380,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "ogle-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-tunali-m2",
+      "name": "Çocuk Menüsü",
+      "desc": "Mini burger + patates + meyve suyu + oyuncak",
+      "price": 200,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [
+       "cocuk-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "burgerler",
+    "name": "Burgerler",
+    "items": [
+     {
+      "id": "burger-atolyesi-tunali-p3",
+      "name": "Klasik Burger",
+      "desc": "150 g dana köfte, marul, domates, turşu",
+      "price": 260,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-tunali-p4",
+      "name": "Cheeseburger",
+      "desc": "150 g köfte, çift cheddar, karamelize soğan",
+      "price": 290,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-tunali-p5",
+      "name": "Tavuk Burger",
+      "desc": "Çıtır tavuk, coleslaw, ranch sos",
+      "price": 235,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     }
+    ]
+   },
+   {
+    "slug": "atistirmaliklar",
+    "name": "Atıştırmalıklar",
+    "items": [
+     {
+      "id": "burger-atolyesi-tunali-p6",
+      "name": "Patates Kızartması",
+      "desc": "Baharatlı, büyük boy",
+      "price": 80,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-tunali-p7",
+      "name": "Tavuk Kanat (8 adet)",
+      "desc": "Acı soslu",
+      "price": 190,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "burger-atolyesi-tunali-p8",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 45,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "burger-atolyesi-tunali-p9",
+      "name": "Ayran",
+      "desc": "300 ml",
+      "price": 35,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "etlik-pide-salonu",
+  "name": "Etlik Pide Salonu",
+  "chain": null,
+  "city": "ankara",
+  "cityName": "Ankara",
+  "district": "kecioren",
+  "districtName": "Keçiören",
+  "categories": [
+   "pide-lahmacun"
+  ],
+  "foods": [
+   "lahmacun",
+   "kasarli-pide"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "ogrenci-menusu",
+   "aile-menusu"
+  ],
+  "icon": "lahmacun",
+  "color": "#c4452c",
+  "rating": 4.6,
+  "reviews": 450,
+  "eta": [
+   30,
+   45
+  ],
+  "minOrder": 150,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": false,
+  "since": 1998,
+  "hours": "10:00 - 23:00",
+  "address": "Keçiören Merkez Mah. Örnek Sok. No: 37, Keçiören / Ankara",
+  "phone": "0216 555 19 39",
+  "whatsapp": "905550001009",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Keçiören'de 1998 yılından beri hizmet veren Etlik Pide Salonu, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "etlik-pide-salonu-m1",
+      "name": "3 Lahmacun + Ayran",
+      "desc": "Öğle saatlerine özel",
+      "price": 280,
+      "oldPrice": 315,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "ogrenci-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "etlik-pide-salonu-m2",
+      "name": "Pide Ziyafeti",
+      "desc": "2 kaşarlı + 1 kıymalı pide + 3 ayran",
+      "price": 670,
+      "oldPrice": 740,
+      "foods": [],
+      "menus": [
+       "aile-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "lahmacun",
+    "name": "Lahmacun",
+    "items": [
+     {
+      "id": "etlik-pide-salonu-p3",
+      "name": "Lahmacun",
+      "desc": "İnce hamur, el kıyması iç, limon ve yeşillik ile",
+      "price": 95,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     },
+     {
+      "id": "etlik-pide-salonu-p4",
+      "name": "Acılı Lahmacun",
+      "desc": "Antep usulü acılı iç",
+      "price": 100,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     }
+    ]
+   },
+   {
+    "slug": "pideler",
+    "name": "Pideler",
+    "items": [
+     {
+      "id": "etlik-pide-salonu-p5",
+      "name": "Kaşarlı Pide",
+      "desc": "Bol kaşar, tereyağı",
+      "price": 195,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "etlik-pide-salonu-p6",
+      "name": "Kıymalı Pide",
+      "desc": "Kıyma, soğan, biber",
+      "price": 215,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "etlik-pide-salonu-p7",
+      "name": "Kuşbaşılı Kaşarlı Pide",
+      "desc": "Dana kuşbaşı ve kaşar",
+      "price": 270,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "etlik-pide-salonu-p8",
+      "name": "Ayran",
+      "desc": "Yayık ayranı, 300 ml",
+      "price": 35,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "etlik-pide-salonu-p9",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 45,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kordon-kebap",
+  "name": "Kordon Kebap",
+  "chain": null,
+  "city": "izmir",
+  "cityName": "İzmir",
+  "district": "karsiyaka",
+  "districtName": "Karşıyaka",
+  "categories": [
+   "kebap"
+  ],
+  "foods": [
+   "adana-kebap",
+   "iskender",
+   "tavuk-kanat",
+   "doner",
+   "kunefe"
+  ],
+  "menus": [
+   "kampanyali",
+   "ogle-menusu",
+   "aile-menusu"
+  ],
+  "icon": "kebap",
+  "color": "#8a3d1f",
+  "rating": 4.7,
+  "reviews": 730,
+  "eta": [
+   30,
+   45
+  ],
+  "minOrder": 200,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2005,
+  "hours": "11:00 - 00:00",
+  "address": "Karşıyaka Merkez Mah. Örnek Sok. No: 40, Karşıyaka / İzmir",
+  "phone": "0212 555 20 40",
+  "whatsapp": "905550001010",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Karşıyaka'de 2005 yılından beri hizmet veren Kordon Kebap, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "kordon-kebap-m1",
+      "name": "Adana Menü",
+      "desc": "Adana kebap + ayran + künefe",
+      "price": 560,
+      "oldPrice": 645,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "ogle-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "kordon-kebap-m2",
+      "name": "Aile Menüsü (4 kişilik)",
+      "desc": "2 Adana, 2 Tavuk şiş, 4 ayran, salata",
+      "price": 1415,
+      "oldPrice": 1635,
+      "foods": [],
+      "menus": [
+       "aile-menusu",
+       "kampanyali"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "kebaplar",
+    "name": "Kebaplar",
+    "items": [
+     {
+      "id": "kordon-kebap-p3",
+      "name": "Adana Kebap",
+      "desc": "Zırhta çekilmiş acılı kıyma, lavaş, közlenmiş biber ve domates",
+      "price": 400,
+      "oldPrice": null,
+      "foods": [
+       "adana-kebap"
+      ],
+      "menus": [],
+      "icon": "kebap"
+     },
+     {
+      "id": "kordon-kebap-p4",
+      "name": "Urfa Kebap",
+      "desc": "Acısız zırh kıyma, sumaklı soğan ve közlenmiş sebze",
+      "price": 400,
+      "oldPrice": null,
+      "foods": [
+       "adana-kebap"
+      ],
+      "menus": [],
+      "icon": "kebap"
+     },
+     {
+      "id": "kordon-kebap-p5",
+      "name": "İskender",
+      "desc": "Yaprak döner, tereyağı, domates sosu ve yoğurt",
+      "price": 455,
+      "oldPrice": null,
+      "foods": [
+       "iskender"
+      ],
+      "menus": [],
+      "icon": "kebap"
+     },
+     {
+      "id": "kordon-kebap-p6",
+      "name": "Tavuk Şiş",
+      "desc": "Marine edilmiş tavuk göğsü, bulgur pilavı ile",
+      "price": 340,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "durumler",
+    "name": "Dürümler",
+    "items": [
+     {
+      "id": "kordon-kebap-p7",
+      "name": "Adana Dürüm",
+      "desc": "Lavaşa sarılı Adana, soğan ve maydanoz",
+      "price": 285,
+      "oldPrice": null,
+      "foods": [
+       "adana-kebap"
+      ],
+      "menus": [],
+      "icon": "durum"
+     },
+     {
+      "id": "kordon-kebap-p8",
+      "name": "Et Döner Dürüm",
+      "desc": "Yaprak et döner, domates, turşu",
+      "price": 265,
+      "oldPrice": null,
+      "foods": [
+       "doner"
+      ],
+      "menus": [],
+      "icon": "durum"
+     },
+     {
+      "id": "kordon-kebap-p9",
+      "name": "Tavuk Döner Dürüm",
+      "desc": "Tavuk döner, patates, özel sos",
+      "price": 200,
+      "oldPrice": null,
+      "foods": [
+       "doner"
+      ],
+      "menus": [],
+      "icon": "durum"
+     }
+    ]
+   },
+   {
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "items": [
+     {
+      "id": "kordon-kebap-p10",
+      "name": "Künefe",
+      "desc": "Hatay peyniri ile sıcak servis",
+      "price": 180,
+      "oldPrice": null,
+      "foods": [
+       "kunefe"
+      ],
+      "menus": [],
+      "icon": "tatli"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "kordon-kebap-p11",
+      "name": "Ayran",
+      "desc": "Yayık ayranı, 300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "kordon-kebap-p12",
+      "name": "Şalgam",
+      "desc": "Acılı, 330 ml",
+      "price": 45,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bornova-pizza-house",
+  "name": "Bornova Pizza House",
+  "chain": null,
+  "city": "izmir",
+  "cityName": "İzmir",
+  "district": "bornova",
+  "districtName": "Bornova",
+  "categories": [
+   "pizza"
+  ],
+  "foods": [
+   "margarita-pizza",
+   "karisik-pizza",
+   "tavuk-kanat"
+  ],
+  "menus": [
+   "kampanyali",
+   "aile-menusu",
+   "ogrenci-menusu",
+   "vejetaryen"
+  ],
+  "icon": "pizza",
+  "color": "#d9822b",
+  "rating": 4.3,
+  "reviews": 380,
+  "eta": [
+   30,
+   45
+  ],
+  "minOrder": 200,
+  "deliveryFee": 20,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2019,
+  "hours": "09:00 - 22:00",
+  "address": "Bornova Merkez Mah. Örnek Sok. No: 43, Bornova / İzmir",
+  "phone": "0216 555 21 41",
+  "whatsapp": "905550001011",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Bornova'de 2019 yılından beri hizmet veren Bornova Pizza House, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "bornova-pizza-house-m1",
+      "name": "2 Orta Pizza + 1 L Kola",
+      "desc": "İstediğin iki pizza",
+      "price": 575,
+      "oldPrice": 650,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "aile-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "bornova-pizza-house-m2",
+      "name": "Öğrenci Menü",
+      "desc": "Küçük margarita + kutu kola",
+      "price": 200,
+      "oldPrice": 235,
+      "foods": [],
+      "menus": [
+       "ogrenci-menusu",
+       "vejetaryen"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "pizzalar",
+    "name": "Pizzalar",
+    "items": [
+     {
+      "id": "bornova-pizza-house-p3",
+      "name": "Margarita",
+      "desc": "Domates sosu, mozzarella, fesleğen",
+      "price": 260,
+      "oldPrice": null,
+      "foods": [
+       "margarita-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     },
+     {
+      "id": "bornova-pizza-house-p4",
+      "name": "Karışık",
+      "desc": "Sucuk, salam, mantar, biber, zeytin",
+      "price": 325,
+      "oldPrice": null,
+      "foods": [
+       "karisik-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     },
+     {
+      "id": "bornova-pizza-house-p5",
+      "name": "Dört Peynirli",
+      "desc": "Mozzarella, cheddar, parmesan, rokfor",
+      "price": 340,
+      "oldPrice": null,
+      "foods": [
+       "karisik-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     },
+     {
+      "id": "bornova-pizza-house-p6",
+      "name": "Sebzeli",
+      "desc": "Mantar, biber, mısır, zeytin, domates",
+      "price": 290,
+      "oldPrice": null,
+      "foods": [
+       "margarita-pizza"
+      ],
+      "menus": [],
+      "icon": "pizza"
+     }
+    ]
+   },
+   {
+    "slug": "yan-urunler",
+    "name": "Yan Ürünler",
+    "items": [
+     {
+      "id": "bornova-pizza-house-p7",
+      "name": "Sarımsaklı Ekmek",
+      "desc": "Fırından, tereyağlı",
+      "price": 80,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "bornova-pizza-house-p8",
+      "name": "Tavuk Kanat (6 adet)",
+      "desc": "Barbekü soslu",
+      "price": 160,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "bornova-pizza-house-p9",
+      "name": "Kola",
+      "desc": "1 L",
+      "price": 65,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "bornova-pizza-house-p10",
+      "name": "Limonata",
+      "desc": "Ev yapımı, 330 ml",
+      "price": 55,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "alsancak-fit-mutfak",
+  "name": "Alsancak Fit Mutfak",
+  "chain": null,
+  "city": "izmir",
+  "cityName": "İzmir",
+  "district": "konak",
+  "districtName": "Konak",
+  "categories": [
+   "saglikli"
+  ],
+  "foods": [
+   "sezar-salata"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "vejetaryen"
+  ],
+  "icon": "salata",
+  "color": "#4f8a2b",
+  "rating": 4.6,
+  "reviews": 210,
+  "eta": [
+   25,
+   35
+  ],
+  "minOrder": 200,
+  "deliveryFee": 15,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2020,
+  "hours": "10:00 - 23:00",
+  "address": "Konak Merkez Mah. Örnek Sok. No: 46, Konak / İzmir",
+  "phone": "0212 555 22 42",
+  "whatsapp": "905550001012",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Konak'de 2020 yılından beri hizmet veren Alsancak Fit Mutfak, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "alsancak-fit-mutfak-m1",
+      "name": "Fit Öğle Menüsü",
+      "desc": "Bowl + smoothie",
+      "price": 360,
+      "oldPrice": 400,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "vejetaryen"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "salatalar",
+    "name": "Salatalar",
+    "items": [
+     {
+      "id": "alsancak-fit-mutfak-p2",
+      "name": "Sezar Salata",
+      "desc": "Izgara tavuk, parmesan, kruton",
+      "price": 260,
+      "oldPrice": null,
+      "foods": [
+       "sezar-salata"
+      ],
+      "menus": [],
+      "icon": "salata"
+     },
+     {
+      "id": "alsancak-fit-mutfak-p3",
+      "name": "Kinoalı Bowl",
+      "desc": "Kinoa, avokado, nohut, nar",
+      "price": 280,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "salata"
+     },
+     {
+      "id": "alsancak-fit-mutfak-p4",
+      "name": "Ton Balıklı Salata",
+      "desc": "Mısır, zeytin, yeşillik",
+      "price": 270,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "salata"
+     }
+    ]
+   },
+   {
+    "slug": "wrap",
+    "name": "Wrap",
+    "items": [
+     {
+      "id": "alsancak-fit-mutfak-p5",
+      "name": "Tavuklu Wrap",
+      "desc": "Tam buğday lavaş, yoğurtlu sos",
+      "price": 230,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "durum"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "alsancak-fit-mutfak-p6",
+      "name": "Detoks Smoothie",
+      "desc": "Ispanak, elma, zencefil",
+      "price": 120,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nilufer-kunefe-baklava",
+  "name": "Nilüfer Künefe & Baklava",
+  "chain": null,
+  "city": "bursa",
+  "cityName": "Bursa",
+  "district": "nilufer",
+  "districtName": "Nilüfer",
+  "categories": [
+   "tatli",
+   "kahve"
+  ],
+  "foods": [
+   "kunefe"
+  ],
+  "menus": [
+   "kampanyali"
+  ],
+  "icon": "tatli",
+  "color": "#7b2d6e",
+  "rating": 4.8,
+  "reviews": 520,
+  "eta": [
+   25,
+   40
+  ],
+  "minOrder": 150,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": true,
+  "since": 2008,
+  "hours": "11:00 - 00:00",
+  "address": "Nilüfer Merkez Mah. Örnek Sok. No: 49, Nilüfer / Bursa",
+  "phone": "0216 555 23 43",
+  "whatsapp": "905550001013",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Nilüfer'de 2008 yılından beri hizmet veren Nilüfer Künefe & Baklava, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "nilufer-kunefe-baklava-m1",
+      "name": "Tatlı Tabağı",
+      "desc": "Künefe + baklava + 2 çay",
+      "price": 480,
+      "oldPrice": 540,
+      "foods": [],
+      "menus": [
+       "kampanyali"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "items": [
+     {
+      "id": "nilufer-kunefe-baklava-p2",
+      "name": "Künefe",
+      "desc": "Antep fıstıklı",
+      "price": 210,
+      "oldPrice": null,
+      "foods": [
+       "kunefe"
+      ],
+      "menus": [],
+      "icon": "tatli"
+     },
+     {
+      "id": "nilufer-kunefe-baklava-p3",
+      "name": "Fıstıklı Baklava (1 porsiyon)",
+      "desc": "4 dilim",
+      "price": 260,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tatli"
+     },
+     {
+      "id": "nilufer-kunefe-baklava-p4",
+      "name": "Kazandibi",
+      "desc": "Tarçınlı",
+      "price": 130,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tatli"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "nilufer-kunefe-baklava-p5",
+      "name": "Türk Kahvesi",
+      "desc": "Lokum ile",
+      "price": 80,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "kahve"
+     },
+     {
+      "id": "nilufer-kunefe-baklava-p6",
+      "name": "Çay",
+      "desc": "İnce belli bardak",
+      "price": 25,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "kahve"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lara-ev-mutfagi",
+  "name": "Lara Ev Mutfağı",
+  "chain": null,
+  "city": "antalya",
+  "cityName": "Antalya",
+  "district": "muratpasa",
+  "districtName": "Muratpaşa",
+  "categories": [
+   "ev-yemekleri"
+  ],
+  "foods": [
+   "kuru-fasulye",
+   "manti"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "kampanyali",
+   "ogrenci-menusu"
+  ],
+  "icon": "tencere",
+  "color": "#b02a49",
+  "rating": 4.5,
+  "reviews": 190,
+  "eta": [
+   30,
+   45
+  ],
+  "minOrder": 160,
+  "deliveryFee": 10,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2013,
+  "hours": "09:00 - 22:00",
+  "address": "Muratpaşa Merkez Mah. Örnek Sok. No: 52, Muratpaşa / Antalya",
+  "phone": "0212 555 24 44",
+  "whatsapp": "905550001014",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Muratpaşa'de 2013 yılından beri hizmet veren Lara Ev Mutfağı, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "lara-ev-mutfagi-m1",
+      "name": "Öğle Tabldot",
+      "desc": "Çorba + ana yemek + pilav + tatlı",
+      "price": 260,
+      "oldPrice": 305,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "kampanyali"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "lara-ev-mutfagi-m2",
+      "name": "Öğrenci Tabağı",
+      "desc": "Kuru fasulye + pilav + ayran",
+      "price": 200,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [
+       "ogrenci-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "gunun-yemekleri",
+    "name": "Günün Yemekleri",
+    "items": [
+     {
+      "id": "lara-ev-mutfagi-p3",
+      "name": "Kuru Fasulye",
+      "desc": "Tereyağlı, pilav ile",
+      "price": 190,
+      "oldPrice": null,
+      "foods": [
+       "kuru-fasulye"
+      ],
+      "menus": [],
+      "icon": "tencere"
+     },
+     {
+      "id": "lara-ev-mutfagi-p4",
+      "name": "İzmir Köfte",
+      "desc": "Fırında patates ve biber ile",
+      "price": 235,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tencere"
+     },
+     {
+      "id": "lara-ev-mutfagi-p5",
+      "name": "Karnıyarık",
+      "desc": "Kıymalı patlıcan, pilav ile",
+      "price": 225,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tencere"
+     }
+    ]
+   },
+   {
+    "slug": "manti-hamur-isi",
+    "name": "Mantı & Hamur İşi",
+    "items": [
+     {
+      "id": "lara-ev-mutfagi-p6",
+      "name": "Kayseri Mantısı",
+      "desc": "Yoğurt, tereyağlı biber sos",
+      "price": 215,
+      "oldPrice": null,
+      "foods": [
+       "manti"
+      ],
+      "menus": [],
+      "icon": "manti"
+     },
+     {
+      "id": "lara-ev-mutfagi-p7",
+      "name": "Su Böreği",
+      "desc": "Peynirli, 1 porsiyon",
+      "price": 135,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "corbalar",
+    "name": "Çorbalar",
+    "items": [
+     {
+      "id": "lara-ev-mutfagi-p8",
+      "name": "Mercimek Çorbası",
+      "desc": "Limon ve kıtır ekmek ile",
+      "price": 80,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tencere"
+     }
+    ]
+   },
+   {
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "items": [
+     {
+      "id": "lara-ev-mutfagi-p9",
+      "name": "Sütlaç",
+      "desc": "Fırın sütlaç",
+      "price": 100,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "tatli"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "konyaalti-balikcisi",
+  "name": "Konyaaltı Balıkçısı",
+  "chain": null,
+  "city": "antalya",
+  "cityName": "Antalya",
+  "district": "muratpasa",
+  "districtName": "Muratpaşa",
+  "categories": [
+   "deniz-urunleri"
+  ],
+  "foods": [
+   "levrek"
+  ],
+  "menus": [
+   "kampanyali"
+  ],
+  "icon": "balik",
+  "color": "#3e8fd8",
+  "rating": 4.4,
+  "reviews": 160,
+  "eta": [
+   40,
+   55
+  ],
+  "minOrder": 300,
+  "deliveryFee": 25,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2011,
+  "hours": "10:00 - 23:00",
+  "address": "Muratpaşa Merkez Mah. Örnek Sok. No: 55, Muratpaşa / Antalya",
+  "phone": "0216 555 25 45",
+  "whatsapp": "905550001015",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Muratpaşa'de 2011 yılından beri hizmet veren Konyaaltı Balıkçısı, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "konyaalti-balikcisi-m1",
+      "name": "Balık Menü",
+      "desc": "Levrek + salata + tatlı",
+      "price": 640,
+      "oldPrice": 720,
+      "foods": [],
+      "menus": [
+       "kampanyali"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "baliklar",
+    "name": "Balıklar",
+    "items": [
+     {
+      "id": "konyaalti-balikcisi-p2",
+      "name": "Izgara Levrek",
+      "desc": "Roka salatası ve köz biber ile",
+      "price": 520,
+      "oldPrice": null,
+      "foods": [
+       "levrek"
+      ],
+      "menus": [],
+      "icon": "balik"
+     },
+     {
+      "id": "konyaalti-balikcisi-p3",
+      "name": "Balık Ekmek",
+      "desc": "Uskumru, soğan, marul",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "balik"
+     },
+     {
+      "id": "konyaalti-balikcisi-p4",
+      "name": "Kalamar Tava",
+      "desc": "Tarator sos ile",
+      "price": 380,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "balik"
+     }
+    ]
+   },
+   {
+    "slug": "salatalar",
+    "name": "Salatalar",
+    "items": [
+     {
+      "id": "konyaalti-balikcisi-p5",
+      "name": "Çoban Salata",
+      "desc": "Domates, salatalık, biber, soğan",
+      "price": 120,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "salata"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "konyaalti-balikcisi-p6",
+      "name": "Limonata",
+      "desc": "330 ml",
+      "price": 60,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burger-atolyesi-moda",
+  "name": "Burger Atölyesi Moda",
+  "chain": "burger-atolyesi",
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "kadikoy",
+  "districtName": "Kadıköy",
+  "categories": [
+   "burger"
+  ],
+  "foods": [
+   "cheeseburger",
+   "tavuk-kanat"
+  ],
+  "menus": [
+   "kampanyali",
+   "ogle-menusu",
+   "cocuk-menusu"
+  ],
+  "icon": "burger",
+  "color": "#1f1f1f",
+  "rating": 4.6,
+  "reviews": 720,
+  "eta": [
+   20,
+   35
+  ],
+  "minOrder": 200,
+  "deliveryFee": 15,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2021,
+  "hours": "11:00 - 00:00",
+  "address": "Kadıköy Merkez Mah. Örnek Sok. No: 58, Kadıköy / İstanbul",
+  "phone": "0212 555 26 46",
+  "whatsapp": "905550001016",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Kadıköy'de 2021 yılından beri hizmet veren Burger Atölyesi Moda, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "burger-atolyesi-moda-m1",
+      "name": "Burger Menü",
+      "desc": "Klasik burger + patates + içecek",
+      "price": 380,
+      "oldPrice": 440,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "ogle-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-moda-m2",
+      "name": "Çocuk Menüsü",
+      "desc": "Mini burger + patates + meyve suyu + oyuncak",
+      "price": 230,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [
+       "cocuk-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "burgerler",
+    "name": "Burgerler",
+    "items": [
+     {
+      "id": "burger-atolyesi-moda-p3",
+      "name": "Klasik Burger",
+      "desc": "150 g dana köfte, marul, domates, turşu",
+      "price": 305,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-moda-p4",
+      "name": "Cheeseburger",
+      "desc": "150 g köfte, çift cheddar, karamelize soğan",
+      "price": 335,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-moda-p5",
+      "name": "Tavuk Burger",
+      "desc": "Çıtır tavuk, coleslaw, ranch sos",
+      "price": 275,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     }
+    ]
+   },
+   {
+    "slug": "atistirmaliklar",
+    "name": "Atıştırmalıklar",
+    "items": [
+     {
+      "id": "burger-atolyesi-moda-p6",
+      "name": "Patates Kızartması",
+      "desc": "Baharatlı, büyük boy",
+      "price": 95,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-moda-p7",
+      "name": "Tavuk Kanat (8 adet)",
+      "desc": "Acı soslu",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "burger-atolyesi-moda-p8",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 55,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "burger-atolyesi-moda-p9",
+      "name": "Ayran",
+      "desc": "300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burger-atolyesi-bahariye",
+  "name": "Burger Atölyesi Bahariye",
+  "chain": "burger-atolyesi",
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "kadikoy",
+  "districtName": "Kadıköy",
+  "categories": [
+   "burger"
+  ],
+  "foods": [
+   "cheeseburger",
+   "tavuk-kanat"
+  ],
+  "menus": [
+   "kampanyali",
+   "ogle-menusu",
+   "cocuk-menusu"
+  ],
+  "icon": "burger",
+  "color": "#1f1f1f",
+  "rating": 4.4,
+  "reviews": 390,
+  "eta": [
+   25,
+   40
+  ],
+  "minOrder": 200,
+  "deliveryFee": 15,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2023,
+  "hours": "09:00 - 22:00",
+  "address": "Kadıköy Merkez Mah. Örnek Sok. No: 61, Kadıköy / İstanbul",
+  "phone": "0216 555 27 47",
+  "whatsapp": "905550001017",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Kadıköy'de 2023 yılından beri hizmet veren Burger Atölyesi Bahariye, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "burger-atolyesi-bahariye-m1",
+      "name": "Burger Menü",
+      "desc": "Klasik burger + patates + içecek",
+      "price": 380,
+      "oldPrice": 440,
+      "foods": [],
+      "menus": [
+       "kampanyali",
+       "ogle-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-bahariye-m2",
+      "name": "Çocuk Menüsü",
+      "desc": "Mini burger + patates + meyve suyu + oyuncak",
+      "price": 230,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [
+       "cocuk-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "burgerler",
+    "name": "Burgerler",
+    "items": [
+     {
+      "id": "burger-atolyesi-bahariye-p3",
+      "name": "Klasik Burger",
+      "desc": "150 g dana köfte, marul, domates, turşu",
+      "price": 305,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-bahariye-p4",
+      "name": "Cheeseburger",
+      "desc": "150 g köfte, çift cheddar, karamelize soğan",
+      "price": 335,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     },
+     {
+      "id": "burger-atolyesi-bahariye-p5",
+      "name": "Tavuk Burger",
+      "desc": "Çıtır tavuk, coleslaw, ranch sos",
+      "price": 275,
+      "oldPrice": null,
+      "foods": [
+       "cheeseburger"
+      ],
+      "menus": [],
+      "icon": "burger"
+     }
+    ]
+   },
+   {
+    "slug": "atistirmaliklar",
+    "name": "Atıştırmalıklar",
+    "items": [
+     {
+      "id": "burger-atolyesi-bahariye-p6",
+      "name": "Patates Kızartması",
+      "desc": "Baharatlı, büyük boy",
+      "price": 95,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "menu"
+     },
+     {
+      "id": "burger-atolyesi-bahariye-p7",
+      "name": "Tavuk Kanat (8 adet)",
+      "desc": "Acı soslu",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [
+       "tavuk-kanat"
+      ],
+      "menus": [],
+      "icon": "tavuk"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "burger-atolyesi-bahariye-p8",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 55,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "burger-atolyesi-bahariye-p9",
+      "name": "Ayran",
+      "desc": "300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lahmacun-sarayi-atasehir",
+  "name": "Lahmacun Sarayı Ataşehir",
+  "chain": "lahmacun-sarayi",
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "atasehir",
+  "districtName": "Ataşehir",
+  "categories": [
+   "pide-lahmacun"
+  ],
+  "foods": [
+   "lahmacun",
+   "kasarli-pide"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "ogrenci-menusu",
+   "aile-menusu"
+  ],
+  "icon": "lahmacun",
+  "color": "#d9822b",
+  "rating": 4.6,
+  "reviews": 410,
+  "eta": [
+   25,
+   40
+  ],
+  "minOrder": 150,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2019,
+  "hours": "10:00 - 23:00",
+  "address": "Ataşehir Merkez Mah. Örnek Sok. No: 64, Ataşehir / İstanbul",
+  "phone": "0212 555 28 48",
+  "whatsapp": "905550001018",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Ataşehir'de 2019 yılından beri hizmet veren Lahmacun Sarayı Ataşehir, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-atasehir-m1",
+      "name": "3 Lahmacun + Ayran",
+      "desc": "Öğle saatlerine özel",
+      "price": 315,
+      "oldPrice": 350,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "ogrenci-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "lahmacun-sarayi-atasehir-m2",
+      "name": "Pide Ziyafeti",
+      "desc": "2 kaşarlı + 1 kıymalı pide + 3 ayran",
+      "price": 750,
+      "oldPrice": 825,
+      "foods": [],
+      "menus": [
+       "aile-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "lahmacun",
+    "name": "Lahmacun",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-atasehir-p3",
+      "name": "Lahmacun",
+      "desc": "İnce hamur, el kıyması iç, limon ve yeşillik ile",
+      "price": 105,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     },
+     {
+      "id": "lahmacun-sarayi-atasehir-p4",
+      "name": "Acılı Lahmacun",
+      "desc": "Antep usulü acılı iç",
+      "price": 115,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     }
+    ]
+   },
+   {
+    "slug": "pideler",
+    "name": "Pideler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-atasehir-p5",
+      "name": "Kaşarlı Pide",
+      "desc": "Bol kaşar, tereyağı",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "lahmacun-sarayi-atasehir-p6",
+      "name": "Kıymalı Pide",
+      "desc": "Kıyma, soğan, biber",
+      "price": 240,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "lahmacun-sarayi-atasehir-p7",
+      "name": "Kuşbaşılı Kaşarlı Pide",
+      "desc": "Dana kuşbaşı ve kaşar",
+      "price": 305,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-atasehir-p8",
+      "name": "Ayran",
+      "desc": "Yayık ayranı, 300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "lahmacun-sarayi-atasehir-p9",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 50,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lahmacun-sarayi-kozyatagi",
+  "name": "Lahmacun Sarayı Kozyatağı",
+  "chain": "lahmacun-sarayi",
+  "city": "istanbul",
+  "cityName": "İstanbul",
+  "district": "kadikoy",
+  "districtName": "Kadıköy",
+  "categories": [
+   "pide-lahmacun"
+  ],
+  "foods": [
+   "lahmacun",
+   "kasarli-pide"
+  ],
+  "menus": [
+   "ogle-menusu",
+   "ogrenci-menusu",
+   "aile-menusu"
+  ],
+  "icon": "lahmacun",
+  "color": "#d9822b",
+  "rating": 4.5,
+  "reviews": 280,
+  "eta": [
+   30,
+   45
+  ],
+  "minOrder": 150,
+  "deliveryFee": 0,
+  "ownCourier": true,
+  "featured": false,
+  "since": 2022,
+  "hours": "11:00 - 00:00",
+  "address": "Kadıköy Merkez Mah. Örnek Sok. No: 67, Kadıköy / İstanbul",
+  "phone": "0216 555 29 49",
+  "whatsapp": "905550001019",
+  "payment": [
+   "Kapıda nakit",
+   "Kapıda kredi kartı"
+  ],
+  "description": "Kadıköy'de 2022 yılından beri hizmet veren Lahmacun Sarayı Kozyatağı, kendi kurye ekibiyle siparişlerinizi sıcak ve taze olarak kapınıza getirir.",
+  "sections": [
+   {
+    "slug": "menuler",
+    "name": "Menüler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-kozyatagi-m1",
+      "name": "3 Lahmacun + Ayran",
+      "desc": "Öğle saatlerine özel",
+      "price": 315,
+      "oldPrice": 350,
+      "foods": [],
+      "menus": [
+       "ogle-menusu",
+       "ogrenci-menusu"
+      ],
+      "icon": "menu"
+     },
+     {
+      "id": "lahmacun-sarayi-kozyatagi-m2",
+      "name": "Pide Ziyafeti",
+      "desc": "2 kaşarlı + 1 kıymalı pide + 3 ayran",
+      "price": 750,
+      "oldPrice": 825,
+      "foods": [],
+      "menus": [
+       "aile-menusu"
+      ],
+      "icon": "menu"
+     }
+    ]
+   },
+   {
+    "slug": "lahmacun",
+    "name": "Lahmacun",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p3",
+      "name": "Lahmacun",
+      "desc": "İnce hamur, el kıyması iç, limon ve yeşillik ile",
+      "price": 105,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     },
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p4",
+      "name": "Acılı Lahmacun",
+      "desc": "Antep usulü acılı iç",
+      "price": 115,
+      "oldPrice": null,
+      "foods": [
+       "lahmacun"
+      ],
+      "menus": [],
+      "icon": "lahmacun"
+     }
+    ]
+   },
+   {
+    "slug": "pideler",
+    "name": "Pideler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p5",
+      "name": "Kaşarlı Pide",
+      "desc": "Bol kaşar, tereyağı",
+      "price": 220,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p6",
+      "name": "Kıymalı Pide",
+      "desc": "Kıyma, soğan, biber",
+      "price": 240,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     },
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p7",
+      "name": "Kuşbaşılı Kaşarlı Pide",
+      "desc": "Dana kuşbaşı ve kaşar",
+      "price": 305,
+      "oldPrice": null,
+      "foods": [
+       "kasarli-pide"
+      ],
+      "menus": [],
+      "icon": "pide"
+     }
+    ]
+   },
+   {
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "items": [
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p8",
+      "name": "Ayran",
+      "desc": "Yayık ayranı, 300 ml",
+      "price": 40,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     },
+     {
+      "id": "lahmacun-sarayi-kozyatagi-p9",
+      "name": "Kola",
+      "desc": "330 ml kutu",
+      "price": 50,
+      "oldPrice": null,
+      "foods": [],
+      "menus": [],
+      "icon": "icecek"
+     }
+    ]
+   }
+  ]
+ }
+]
