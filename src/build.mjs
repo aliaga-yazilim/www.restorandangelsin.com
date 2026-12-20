@@ -15,6 +15,13 @@ const EXPLICIT = process.argv.includes('--explicit-index');
 const SITE_BASE = process.argv.includes('--base') ? process.argv[process.argv.indexOf('--base') + 1] : '/';
 const sprite = readFileSync(join(SRC, 'assets/sprite.svg'), 'utf8');
 const YEAR = 2026;
+// Google Tag Manager: gtm.js sayfa yüklendikten sonra boşta yüklenir, LCP/INP'yi etkilemez
+const GTM_ID = 'GTM-NG7SMBRT';
+const GTM_HEAD = `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+(function(){function l(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';document.head.appendChild(s);}
+function w(){'requestIdleCallback' in window?requestIdleCallback(l,{timeout:2000}):setTimeout(l,1);}
+document.readyState==='complete'?w():addEventListener('load',w);})();</script>`;
+const GTM_BODY = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>`;
 
 try { rmSync(OUT, { recursive: true, force: true }); } catch (e) { console.warn('Eski çıktı silinemedi, üzerine yazılıyor:', e.code); }
 mkdirSync(OUT, { recursive: true });
@@ -115,8 +122,10 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <link rel="preload" href="${L('assets/fonts/fredoka-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${L('assets/fonts/nunito-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${L('assets/styles.css')}">
+${EXPLICIT ? '' : GTM_HEAD}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
 </head><body class="pg-${kind}" data-base="${noindex ? SITE_BASE : '../'.repeat(depth)}" data-explicit="${EXPLICIT ? 1 : 0}"${preset ? ` data-preset='${esc(JSON.stringify(preset))}'` : ''}>
+${EXPLICIT ? '' : GTM_BODY}
 ${sprite}
 ${header}
 <main>${body(L)}</main>

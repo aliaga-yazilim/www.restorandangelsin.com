@@ -3,7 +3,7 @@
 
 export const site = {
   name: 'Restorandan Gelsin',
-  domain: 'https://restorandangelsin.com',
+  domain: 'https://www.restorandangelsin.com',
   tagline: 'Yemek kapınızda, sıcak ve taze',
   phone: '0212 345 67 89',
   whatsapp: '902123456789'

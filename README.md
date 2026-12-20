@@ -27,5 +27,4 @@ GitHub Pages'te proje sayfası (kullanici.github.io/repo/) yerine özel alan ad�
 
 ## GitHub Pages yayını
 Render edilmiş site `docs/` klasöründedir. GitHub > Settings > Pages > Source: "Deploy from a branch", branch `master`, klasör `/docs`.
-- `npm run build:pages` → aliaga-yazilim.github.io/restorandangelsin.com/ adresi için
-- `npm run build:domain` → restorandangelsin.com özel alan adı bağlandığında (docs/CNAME ekleyin)
+- `npm run build:pages` → www.restorandangelsin.com (özel alan adı, docs/CNAME)
