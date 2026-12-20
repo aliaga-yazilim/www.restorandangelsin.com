@@ -28,11 +28,11 @@
 
   /* ---------- Konum ---------- */
   const setLocLabel = () => {
-    const loc = store.get('loc', null), el = $('[data-loc-label]');
-    if (!loc || !el) return;
+    const loc = store.get('loc', null), els = $$('[data-loc-label]');
+    if (!loc || !els.length) return;
     const c = RG.cities.find(x => x.slug === loc.c); if (!c) return;
     const d = c.districts.find(x => x.slug === loc.d);
-    el.textContent = d ? `${d.name}, ${c.name}` : c.name;
+    els.forEach(el => { el.textContent = d ? `${d.name}, ${c.name}` : c.name; });
   };
   $$('[data-setloc]').forEach(a => a.addEventListener('click', () => { const [c, d] = a.dataset.setloc.split('|'); store.set('loc', { c, d }); }));
   setLocLabel();
@@ -46,13 +46,36 @@
     });
   }
 
+  /* ---------- Uygulama kabuğu: üst bar gölgesi, sepet sekmesi, paylaş, geri ---------- */
+  const top = $('.top');
+  if (top) addEventListener('scroll', () => top.classList.toggle('scrolled', scrollY > 4), { passive: true });
+  const drawTabCart = () => {
+    const tab = $('[data-tabcart]'); if (!tab) return;
+    const last = store.get('lastCart', null), badge = $('.tb-badge', tab);
+    if (last && last.n > 0) { tab.href = link(last.path) + '#sepet'; badge.textContent = last.n; badge.hidden = false; }
+    else { tab.href = link('mekanlar/'); badge.hidden = true; }
+  };
+  drawTabCart();
+  $('[data-tabcart]')?.addEventListener('click', e => {
+    const last = store.get('lastCart', null);
+    if (!last || !last.n) { e.preventDefault(); toast('Sepetin boş. Bir mekandan ürün ekle.'); }
+  });
+  $$('[data-share]').forEach(b => b.addEventListener('click', async () => {
+    const data = { title: document.title, url: location.href };
+    try { if (navigator.share) { await navigator.share(data); return; } } catch (e) { if (e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(location.href); toast('Link kopyalandı'); } catch (e) { toast(location.href); }
+  }));
+  $$('[data-back]').forEach(a => a.addEventListener('click', e => {
+    if (history.length > 1 && document.referrer && document.referrer.startsWith(location.origin)) { e.preventDefault(); history.back(); }
+  }));
+
   /* ---------- Hero slider ---------- */
   const slider = $('[data-slider]');
   if (slider) {
     const slides = [...slider.children], dots = $$('[data-dots] button');
     let cur = 0, timer = null;
-    const go = i => { cur = (i + slides.length) % slides.length; slider.scrollTo({ left: slides[cur].offsetLeft, behavior: reduce ? 'auto' : 'smooth' }); };
-    const mark = () => { const i = Math.round(slider.scrollLeft / slider.clientWidth); cur = i; dots.forEach((d, j) => d.setAttribute('aria-current', j === i)); };
+    const go = i => { cur = (i + slides.length) % slides.length; slider.scrollTo({ left: slides[cur].offsetLeft - slides[0].offsetLeft, behavior: reduce ? 'auto' : 'smooth' }); };
+    const mark = () => { const w = slides[1] ? slides[1].offsetLeft - slides[0].offsetLeft : slider.clientWidth; const i = Math.min(slides.length - 1, Math.round(slider.scrollLeft / w)); cur = i; dots.forEach((d, j) => d.setAttribute('aria-current', j === i)); };
     slider.addEventListener('scroll', () => { clearTimeout(slider.t); slider.t = setTimeout(mark, 80); });
     dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
     $('[data-prev]')?.addEventListener('click', () => go(cur - 1));
@@ -161,6 +184,11 @@
       if (st.free) chips.push(['free', '', 'Ücretsiz teslimat']);
       if (st.fast) chips.push(['fast', '', '30 dk ve altı']);
       if (st.min) chips.push(['min', '', `Min. ${st.min} ₺ altı`]);
+      $$('[data-quick]').forEach(b => {
+        const k = b.dataset.quick;
+        b.setAttribute('aria-pressed', k === 'free' ? st.free : k === 'fast' ? st.fast : k === 'rating' ? st.sort === 'rating' : st.menu.has(k));
+      });
+      const fc = $('[data-fcount]'); if (fc) fc.textContent = chips.length || '';
       $('[data-active]').innerHTML = chips.map(([k, v, n]) => `<button type="button" data-k="${k}" data-v="${esc(v)}">${esc(n)}${icon('i-x')}</button>`).join('');
       syncUrl();
     };
@@ -186,6 +214,13 @@
     $$('[data-freset]').forEach(b => b.addEventListener('click', () => {
       Object.assign(st, { q: '', sehir: '', ilce: '', zincir: '', free: false, fast: false, min: '', sort: '' }); ['kategori', 'menu', 'yemek'].forEach(k => st[k].clear()); toUi(); render();
     }));
+    $$('[data-quick]').forEach(b => b.addEventListener('click', () => {
+      const k = b.dataset.quick;
+      if (k === 'free') st.free = !st.free; else if (k === 'fast') st.fast = !st.fast;
+      else if (k === 'rating') st.sort = st.sort === 'rating' ? '' : 'rating';
+      else st.menu.has(k) ? st.menu.delete(k) : st.menu.add(k);
+      toUi(); render();
+    }));
     const fl = $('#filters'), bg = $('.drawer-bg');
     $$('[data-fopen]').forEach(b => b.addEventListener('click', () => { fl.classList.add('open'); bg.classList.add('open'); }));
     $$('[data-fclose]').forEach(b => b.addEventListener('click', () => { fl.classList.remove('open'); bg.classList.remove('open'); }));
@@ -204,7 +239,11 @@
     const lines = () => Object.entries(cart).filter(([, q]) => q > 0).map(([id, q]) => ({ id, q, ...V.items[id] }));
     const subtotal = () => lines().reduce((s, l) => s + l.p * l.q, 0);
     const count = () => lines().reduce((s, l) => s + l.q, 0);
-    const set = (id, q) => { if (q <= 0) delete cart[id]; else cart[id] = q; store.set(key, cart); draw(); };
+    const saveLast = () => { const n = count(); const last = store.get('lastCart', null); if (n) store.set('lastCart', { path: V.path, name: V.name, n }); else if (last && last.path === V.path) store.set('lastCart', null); };
+    const set = (id, q) => { if (q <= 0) delete cart[id]; else cart[id] = q; store.set(key, cart); saveLast(); draw(); };
+    const sheetBg = $('.sheet-bg');
+    const openCart = () => { cartEl.classList.add('open'); sheetBg?.classList.add('open'); };
+    const closeCart = () => { cartEl.classList.remove('open'); sheetBg?.classList.remove('open'); };
 
     const drawControls = () => $$('.item').forEach(it => {
       const id = it.dataset.id, q = cart[id] || 0, ctl = $('[data-ctl]', it), name = esc(V.items[id].n);
@@ -232,10 +271,10 @@
       const inc = e.target.closest('[data-inc]'), dec = e.target.closest('[data-dec]');
       if (inc) { const id = inc.dataset.inc; const was = cart[id] || 0; set(id, was + 1); if (!was) toast(V.items[id].n + ' sepete eklendi'); }
       if (dec) set(dec.dataset.dec, (cart[dec.dataset.dec] || 0) - 1);
-      if (e.target.closest('[data-clear]')) { cart = {}; store.set(key, cart); draw(); }
-      if (e.target.closest('[data-order]')) { cartEl.classList.remove('open'); buildPreview(); openModal('checkout'); }
-      if (e.target.closest('[data-copen]')) cartEl.classList.add('open');
-      if (e.target.closest('[data-cclose]')) cartEl.classList.remove('open');
+      if (e.target.closest('[data-clear]')) { cart = {}; store.set(key, cart); saveLast(); draw(); }
+      if (e.target.closest('[data-order]')) { closeCart(); buildPreview(); openModal('checkout'); }
+      if (e.target.closest('[data-copen]')) openCart();
+      if (e.target.closest('[data-cclose]')) closeCart();
     });
 
     // Menü içi arama
@@ -285,6 +324,17 @@
       sendWa(form, waUrl(V.whatsapp, message()));
     });
     draw();
+    if (location.hash === '#sepet' && count()) openCart();
+    // Kaydırınca beliren kompakt üst bar (mobil)
+    const vbar = $('.vbar'), vinfo = $('.vinfo');
+    if (vbar && vinfo) {
+      const barObs = new IntersectionObserver(([en]) => {
+        const on = !en.isIntersecting && en.boundingClientRect.top < 0;
+        vbar.classList.toggle('on', on); vbar.setAttribute('aria-hidden', !on);
+        $$('[tabindex]', vbar).forEach(x => { x.tabIndex = on ? 0 : -1; });
+      });
+      barObs.observe(vinfo);
+    }
   }
 
   /* ---------- İşletme başvuru formu ---------- */

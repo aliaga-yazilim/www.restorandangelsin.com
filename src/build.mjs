@@ -60,19 +60,23 @@ function write(path, html) {
   writeFileSync(file, html);
 }
 
-function layout({ path, title, desc, body, jsonld, preset, noindex }) {
+function layout({ path, title, desc, body, jsonld, preset, noindex, kind = 'page' }) {
   const depth = path.split('/').filter(Boolean).length - (path.endsWith('/') || path === '' ? 0 : 1);
   const L = noindex ? (p => SITE_BASE + p) : linker(depth);
   if (!noindex) sitemap.push(path);
   const canonical = site.domain + '/' + path;
   const header = `
-<div class="demo-note">Faz 1 tasarım önizlemesi · mekanlar, fiyatlar ve telefonlar örnek veridir</div>
+<div class="demo-note">Faz 1 tasarım önizlemesi · mekanlar, fiyatlar ve telefonlar örnek veridir${EXPLICIT ? ` · <a href="${L('mobil-onizleme.html')}" style="text-decoration:underline">Mobil uygulama görünümü</a>` : ''}</div>
 <header class="top"><div class="wrap">
   <a class="brand" href="${L('')}" aria-label="${site.name} ana sayfa"><img src="${L('assets/chef.webp')}" alt="" width="75" height="44" fetchpriority="low"><div><b>Restorandan</b><span>Gelsin</span></div></a>
   <button class="loc" type="button" data-open="locm">${icon('i-pin')}<span class="t" data-loc-label>Konum seç</span>${icon('i-down')}</button>
   <form class="search" action="${L('mekanlar/')}" role="search" data-search>${icon('i-search')}<input name="q" type="search" placeholder="Mekan, yemek veya mutfak ara" aria-label="Ara"></form>
   <nav class="nav"><a class="link" href="${L('mekanlar/')}">Mekanlar</a><a class="link" href="${L('istanbul/kampanyali/')}">Kampanyalar</a>
   <a class="btn" href="${L('isletmeler-icin/')}" aria-label="İşletmeler için">${icon('i-store')}<span class="t">İşletmeler için</span></a></nav>
+</div>
+<div class="appbar">
+  <button class="aloc" type="button" data-open="locm"><small>Teslimat adresi</small><b>${icon('i-pin')}<span data-loc-label>Konum seç</span>${icon('i-down')}</b></button>
+  <a class="achef" href="${L('')}" aria-label="${site.name} ana sayfa"><img src="${L('assets/chef.webp')}" alt="" width="75" height="44" fetchpriority="low"></a>
 </div>
 <div class="msearch"><form class="search" action="${L('mekanlar/')}" role="search" data-search>${icon('i-search')}<input name="q" type="search" placeholder="Mekan, yemek veya mutfak ara" aria-label="Ara"></form></div>
 </header>`;
@@ -96,7 +100,7 @@ function layout({ path, title, desc, body, jsonld, preset, noindex }) {
 </div></div>`;
   return `<!DOCTYPE html>
 <html lang="tr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="claude:search" content="Restorandan Gelsin yemek sipariş platformunun tasarım önizlemesi. Kendi kuryesi olan restoranlar şehir, kategori, menü ve yemeğe göre filtrelenir; mekan sayfasında ürünler sepete eklenir ve sipariş WhatsApp ile restorana gönderilir. Yemeksepeti benzeri pembe ve mürdüm renkli bir arayüz.">
 <meta name="description" content="${esc(desc)}">
@@ -105,16 +109,35 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}">
 <meta name="theme-color" content="#4a1942">
 <link rel="icon" href="${L('assets/chef.webp')}">
+<link rel="manifest" href="${L('manifest.webmanifest')}">
+<link rel="apple-touch-icon" href="${L('assets/icon-180.png')}">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Gelsin"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preload" href="${L('assets/fonts/fredoka-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${L('assets/fonts/nunito-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${L('assets/styles.css')}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
-</head><body data-base="${noindex ? SITE_BASE : '../'.repeat(depth)}" data-explicit="${EXPLICIT ? 1 : 0}"${preset ? ` data-preset='${esc(JSON.stringify(preset))}'` : ''}>
+</head><body class="pg-${kind}" data-base="${noindex ? SITE_BASE : '../'.repeat(depth)}" data-explicit="${EXPLICIT ? 1 : 0}"${preset ? ` data-preset='${esc(JSON.stringify(preset))}'` : ''}>
 ${sprite}
 ${header}
 <main>${body(L)}</main>
 ${footer}
 ${locModal}
+<nav class="tabbar" aria-label="Uygulama menüsü">
+  <a href="${L('')}"${kind === 'home' ? ' aria-current="page"' : ''}>${icon('i-home')}<span>Keşfet</span></a>
+  <a href="${L('mekanlar/')}"${kind === 'list' && !path.endsWith('kampanyali/') ? ' aria-current="page"' : ''}>${icon('i-search')}<span>Ara</span></a>
+  <a href="${L('istanbul/kampanyali/')}"${path.endsWith('kampanyali/') ? ' aria-current="page"' : ''}>${icon('i-tag')}<span>Kampanyalar</span></a>
+  <a href="${L('mekanlar/')}" data-tabcart${kind === 'venue' ? ' aria-current="page"' : ''}>${icon('i-bag')}<b class="tb-badge" hidden></b><span>Sepet</span></a>
+  <button type="button" data-open="morem">${icon('i-grid')}<span>Daha fazla</span></button>
+</nav>
+<div class="modal sheet" id="morem" role="dialog" aria-modal="true" aria-labelledby="morem-t"><div class="mbox">
+  <div class="mh"><h2 id="morem-t">Daha fazla</h2><button class="icon-btn" type="button" data-close aria-label="Kapat">${icon('i-x')}</button></div>
+  <div class="mlist">
+    <a href="${L('isletmeler-icin/')}">${icon('i-store')}<span><b>Mekanını ekle</b><small>Restoranlar için ücretsiz listeleme</small></span>${icon('i-right')}</a>
+    <a href="${L('mekanlar/')}">${icon('i-search')}<span><b>Tüm mekanlar</b><small>Filtreleyerek ara</small></span>${icon('i-right')}</a>
+    <a href="${L('hakkimizda/')}">${icon('i-home')}<span><b>Hakkımızda</b><small>${site.name} nedir?</small></span>${icon('i-right')}</a>
+  </div>
+  <h3>Şehirler</h3><div class="chips">${cities.map(c => `<a class="chip sm" href="${L(`${c.slug}/`)}">${c.name}</a>`).join('')}</div>
+</div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script defer src="${L('assets/card.js')}"></script>
 <script defer src="${L('assets/data.js')}"></script>
@@ -132,7 +155,7 @@ const slideArt = (s, L) => s.art === 'logo'
   : `<div class="plate">${s.art.map(a => icon(a, '')).join('')}</div>`;
 
 write('', layout({
-  path: '',
+  path: '', kind: 'home',
   title: `${site.name} | Mahallendeki restoranlardan online yemek siparişi`,
   desc: 'Kendi kuryesi olan restoranları şehir, kategori ve yemeğe göre keşfet. Menüleri ve fiyatları gör, siparişini WhatsApp ile doğrudan restorana gönder.',
   jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.domain + '/', potentialAction: { '@type': 'SearchAction', target: site.domain + '/mekanlar/?q={q}', 'query-input': 'required name=q' } },
@@ -141,7 +164,7 @@ write('', layout({
   <div class="slides" data-slider>
   ${slides.map((s, i) => `<div class="slide" style="--sbg:${s.bg};--sac:${s.accent}" aria-label="${i + 1} / ${slides.length}"><div class="wrap">
     <div>${i === 0 ? `<h1>${s.title}</h1>` : `<h2>${s.title}</h2>`}<p>${s.text}</p>
-    ${i === 0 ? `<form class="hsearch" action="${L('mekanlar/')}" data-hsearch><select name="sehir" aria-label="Şehir"><option value="">Tüm şehirler</option>${cities.map(c => `<option value="${c.slug}">${c.name}</option>`).join('')}</select><input name="q" type="search" placeholder="Ne yemek istersin?" aria-label="Yemek ara"><button class="btn" type="submit">${icon('i-search')}<span>Ara</span></button></form>`
+    ${i === 0 ? `<form class="hsearch" action="${L('mekanlar/')}" data-hsearch><select name="sehir" aria-label="Şehir"><option value="">Tüm şehirler</option>${cities.map(c => `<option value="${c.slug}">${c.name}</option>`).join('')}</select><input name="q" type="search" placeholder="Ne yemek istersin?" aria-label="Yemek ara"><button class="btn" type="submit">${icon('i-search')}<span>Ara</span></button></form><a class="btn light m-only" href="${L(s.href)}">${s.cta}${icon('i-right')}</a>`
       : `<a class="btn light" href="${L(s.href)}">${s.cta}${icon('i-right')}</a>`}
     </div><div class="art">${slideArt(s, L)}</div></div></div>`).join('')}
   </div>
@@ -209,7 +232,7 @@ function filterVenues(p) {
 function listing({ path, title, desc, h1, intro, crumbs, preset, seo }) {
   const list = filterVenues(preset);
   write(path, layout({
-    path, title, desc, preset,
+    path, title, desc, preset, kind: 'list',
     jsonld: [crumbJson(crumbs), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.domain}/${vUrl(v)}` })) }],
     body: L => `
 <section class="phead"><div class="wrap">
@@ -219,6 +242,7 @@ function listing({ path, title, desc, h1, intro, crumbs, preset, seo }) {
 <div class="wrap listing">
   <div class="drawer-bg" data-fclose></div>
   <aside class="filters" id="filters" aria-label="Filtreler">
+    <span class="handle" aria-hidden="true"></span>
     <div class="fhead"><h2>Filtrele</h2><button class="linkbtn" type="button" data-freset>Temizle</button></div>
     <input type="search" id="f-q" placeholder="Mekan veya yemek ara" aria-label="Mekan veya yemek ara">
     <div><h3>Konum</h3><div class="two">
@@ -234,6 +258,7 @@ function listing({ path, title, desc, h1, intro, crumbs, preset, seo }) {
     <button class="btn block fbtn" type="button" data-fclose>Sonuçları göster</button>
   </aside>
   <section>
+    <div class="qbar" role="toolbar" aria-label="Hızlı filtreler"><button class="chip sm" type="button" data-fopen>${icon('i-filter')}Filtrele<b data-fcount></b></button><button class="chip sm" type="button" data-quick="free" aria-pressed="false">Ücretsiz teslimat</button><button class="chip sm" type="button" data-quick="fast" aria-pressed="false">30 dk ve altı</button><button class="chip sm" type="button" data-quick="kampanyali" aria-pressed="false">Kampanyalı</button><button class="chip sm" type="button" data-quick="rating" aria-pressed="false">Puanı yüksek</button></div>
     <div class="toolbar"><span class="count" data-count-total>${list.length} mekan</span>
       <div style="display:flex;gap:8px"><button class="btn ghost fbtn" type="button" data-fopen>${icon('i-filter')}Filtrele</button>
       <select id="f-sort" aria-label="Sırala"><option value="">Önerilen</option><option value="rating">Puana göre</option><option value="eta">Teslimat süresi</option><option value="min">Minimum sipariş</option></select></div></div>
@@ -331,11 +356,11 @@ for (const v of venues) {
   const path = vUrl(v);
   const chain = v.chain && chains.find(z => z.slug === v.chain);
   const similar = venues.filter(x => x !== v && (x.city === v.city || x.categories.some(k => v.categories.includes(k)))).slice(0, 4);
-  const vdata = { slug: v.slug, name: v.name, whatsapp: v.whatsapp, minOrder: v.minOrder, deliveryFee: v.deliveryFee, city: v.cityName, district: v.districtName,
+  const vdata = { slug: v.slug, path: vUrl(v), name: v.name, whatsapp: v.whatsapp, minOrder: v.minOrder, deliveryFee: v.deliveryFee, city: v.cityName, district: v.districtName,
     items: Object.fromEntries(v.sections.flatMap(s => s.items).map(i => [i.id, { n: i.name, p: i.price }])) };
   const crumbs = [['Ana sayfa', ''], [c.name, `${c.slug}/`], [v.districtName, `${c.slug}/${v.district}/`], ...(chain ? [[chain.name, `${c.slug}/${v.district}/${chain.slug}/`]] : []), [v.name, path]];
   write(path, layout({
-    path, title: `${v.name}, ${v.districtName} menü ve fiyatları | ${site.name}`,
+    path, kind: 'venue', title: `${v.name}, ${v.districtName} menü ve fiyatları | ${site.name}`,
     desc: `${v.name} (${v.districtName}, ${v.cityName}) menüsü ve güncel fiyatları. ${v.eta[0]}-${v.eta[1]} dk teslimat, minimum sipariş ${tl(v.minOrder)}. WhatsApp ile sipariş ver.`,
     jsonld: [crumbJson(crumbs), {
       '@context': 'https://schema.org', '@type': 'Restaurant', name: v.name, ...(chain ? { brand: { '@type': 'Brand', name: chain.name } } : {}), url: site.domain + '/' + path, telephone: v.phone,
@@ -348,7 +373,9 @@ for (const v of venues) {
 <section class="vhero" style="--vc:${v.color}"><div class="wrap">
   <nav class="crumbs" aria-label="Sayfa yolu">${crumbs.map(([n, p], i) => i === crumbs.length - 1 ? `<span>${esc(n)}</span>` : `${i ? '<span></span>' : ''}<a href="${L(p)}">${esc(n)}</a>`).join('')}</nav>
   ${icon(v.icon, 'art')}
+  <div class="vtop"><a class="icon-btn" href="${L(`${c.slug}/${v.district}/`)}" data-back aria-label="Geri">${icon('i-left')}</a><button class="icon-btn" type="button" data-share aria-label="Paylaş">${icon('i-share')}</button></div>
 </div></section>
+<div class="vbar" aria-hidden="true"><a class="icon-btn" href="${L(`${c.slug}/${v.district}/`)}" data-back tabindex="-1" aria-label="Geri">${icon('i-left')}</a><b>${esc(v.name)}</b><button class="icon-btn" type="button" data-share tabindex="-1" aria-label="Paylaş">${icon('i-share')}</button></div>
 <div class="wrap" style="--vc:${v.color}">
   <div class="vinfo">
     <div class="vlogo" aria-hidden="true">${esc(v.name[0])}</div>
@@ -381,14 +408,16 @@ for (const v of venues) {
       </section>
     </div>
     <aside class="cart" id="cart" aria-label="Sepet">
+      <span class="handle" aria-hidden="true"></span>
       <div style="display:flex;justify-content:space-between;align-items:center"><h2>${icon('i-bag')}Sepetim</h2><button class="icon-btn fbtn" type="button" data-cclose aria-label="Sepeti kapat" style="box-shadow:none;background:var(--soft)">${icon('i-x')}</button></div>
       <div data-cart-body></div>
     </aside>
   </div>
   ${similar.length ? `<section class="sec" style="padding-top:0"><div class="sec-head"><h2>Benzer mekanlar</h2></div><div class="grid">${similar.map(x => venueCard(x, L, catName)).join('')}</div></section>` : ''}
 </div>
+<div class="sheet-bg" data-cclose></div>
 <div class="cbar hide" data-cbar><button class="btn" type="button" data-copen><span>${icon('i-bag')} Sepeti gör (<b data-cbar-n>0</b>)</span><b data-cbar-t>0 ₺</b></button></div>
-<div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="co-t"><form class="mbox" data-checkout novalidate>
+<div class="modal sheet full" id="checkout" role="dialog" aria-modal="true" aria-labelledby="co-t"><form class="mbox" data-checkout novalidate>
   <div class="mh"><h2 id="co-t">Siparişi tamamla</h2><button class="icon-btn" type="button" data-close aria-label="Kapat">${icon('i-x')}</button></div>
   <p class="muted" style="margin:0">Sepetin ve adres bilgin hazır bir mesaj olarak <b>${esc(v.name)}</b> WhatsApp hattına gönderilir. Ödemeyi teslimatta yaparsın.</p>
   <div class="row2"><div class="field"><label for="co-name">Ad soyad</label><input id="co-name" name="name" autocomplete="name" required><span class="err">Adını yaz</span></div>
@@ -443,6 +472,31 @@ write('404.html', layout({
   body: L => `<div class="wrap" style="padding:60px 20px;text-align:center"><div class="empty">${icon('tencere', '')}<h1>Bu tencere boş çıktı</h1><p class="muted">Aradığın sayfa taşınmış ya da hiç olmamış olabilir.</p><a class="btn" href="${L('')}">Ana sayfaya dön</a></div></div>`
 }));
 
+// ---------- Mobil önizleme vitrini (yalnızca önizleme derlemesinde) ----------
+if (EXPLICIT) {
+  const L = linker(0);
+  const screens = [['Keşfet', ''], ['İlçe listesi ve hızlı filtreler', 'istanbul/kadikoy/'], ['Mekan, menü ve sepet', 'istanbul/kadikoy/kebapci-ustam/'], ['Zincir şubeleri', 'istanbul/kadikoy/burger-atolyesi/']];
+  writeFileSync(join(OUT, 'mobil-onizleme.html'), `<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobil uygulama görünümü | ${site.name}</title>
+<meta name="claude:search" content="Restorandan Gelsin mobil web arayüzünün telefon çerçeveleri içinde tıklanabilir önizlemesi: keşfet ekranı, ilçe listesi, mekan menüsü ve sepet, zincir şubeleri.">
+<meta name="robots" content="noindex"><link rel="stylesheet" href="assets/styles.css">
+<style>body{background:#2e0f2a;color:#fff;margin:0}.sh{max-width:1700px;margin:0 auto;padding:28px 20px 40px}.sh h1{color:#fff;font-size:clamp(28px,3.4vw,42px)}.sh>p{color:#f2dbe8;max-width:70ch;margin:8px 0 22px}
+.phones{display:flex;gap:28px;overflow-x:auto;padding:6px 4px 20px;scroll-snap-type:x mandatory}.ph{flex:none;scroll-snap-align:start;text-align:center}
+.frame{width:332px;height:706px;border-radius:44px;background:#111;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative}.frame::before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:96px;height:24px;border-radius:14px;background:#111;z-index:2}
+.scr{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#fff}.scr iframe{width:390px;height:800px;border:0;transform:scale(.789);transform-origin:0 0}
+.ph b{display:block;margin-top:14px;font-family:"Fredoka",sans-serif;font-size:18px}.ph a{color:#ffb3cc;font-size:14px;text-decoration:underline}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:10px}.notes div{background:rgba(255,255,255,.08);border-radius:16px;padding:14px 16px;color:#f2dbe8;font-size:15px}.notes b{color:#fff;display:block;font-family:"Fredoka",sans-serif;font-size:17px;margin-bottom:4px}</style></head>
+<body><div class="sh"><h1>Mobil web, uygulama düzeninde</h1>
+<p>Telefonların içi tıklanabilir: kaydırın, filtreleyin, sepete ürün ekleyin ve siparişi tamamlama ekranını açın. Faz 2'deki mobil uygulama aynı ekran yapısını ve bileşenleri kullanacak.</p>
+<div class="phones">${screens.map(([n, p]) => `<div class="ph"><div class="frame"><div class="scr"><iframe src="${L(p)}" title="${n}" loading="lazy"></iframe></div></div><b>${n}</b><a href="${L(p)}">Tam ekran aç</a></div>`).join('')}</div>
+<div class="notes"><div><b>Alt sekme çubuğu</b>Keşfet, Ara, Kampanyalar, Sepet ve Daha fazla. Sepet sekmesi son sepeti rozetle gösterir.</div>
+<div><b>Adres önce</b>Üstte uygulamalardaki gibi teslimat adresi seçici, altında sabit arama.</div>
+<div><b>Alttan açılan paneller</b>Filtreler, sepet ve konum seçimi alttan açılır; sipariş formu tam ekran açılır.</div>
+<div><b>Mekan ekranı</b>Tam genişlik kapak, geri ve paylaş butonları, kaydırınca beliren kompakt başlık, sabit sepet çubuğu.</div>
+<div><b>Ana ekrana ekle</b>PWA manifesti ile site telefona uygulama gibi kurulabilir (ikon, tam ekran, tema rengi).</div></div>
+</div></body></html>`);
+}
+
 // ---------- Veri ve SEO dosyaları ----------
 const summary = venues.map(({ sections, description, payment, address, ...rest }) => rest);
 writeFileSync(join(OUT, 'assets/data.js'), `window.RG=${JSON.stringify({ categories, foods, menuTypes, cities, chains, venues: summary })};\n`);
@@ -451,4 +505,9 @@ writeFileSync(join(OUT, 'api/venues.json'), JSON.stringify(venues, null, 1));
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map(p => `  <url><loc>${site.domain}/${p}</loc></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.domain}/sitemap.xml\n`);
 writeFileSync(join(OUT, '.nojekyll'), '');
+writeFileSync(join(OUT, 'manifest.webmanifest'), JSON.stringify({
+  name: site.name, short_name: 'Gelsin', lang: 'tr', start_url: './', scope: './', display: 'standalone',
+  background_color: '#ffffff', theme_color: '#4a1942', description: site.tagline,
+  icons: [{ src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' }, { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }]
+}, null, 1));
 console.log(`${sitemap.length} sayfa üretildi -> ${OUT}${EXPLICIT ? ' (explicit index)' : ''}`);
